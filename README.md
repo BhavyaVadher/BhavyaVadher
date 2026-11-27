@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Bhavya%20Vadher&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Senior%20Developer%20%E2%80%A2%20Data%20%26%20Analytics%20%E2%80%A2%20AI%2FML&descAlignY=58&descSize=18&animation=fadeIn" alt="Bhavya Vadher" />
+  <img src="./assets/banner.svg" width="100%" alt="Bhavya Vadher — Senior Developer · Data & Analytics · AI/ML" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Migrating+enterprise+R+%E2%86%92+Python+%40+CIBC;Building+pipelines+on+Databricks+%2B+Azure+Data+Factory;Turning+messy+data+into+executive+dashboards;Shipping+NLP+%26+computer+vision+side+projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Migrating+enterprise+R+%E2%86%92+Python+%40+CIBC;Building+pipelines+on+Databricks+%2B+Azure+Data+Factory;Turning+messy+data+into+executive+dashboards;Shipping+NLP+%26+computer+vision+projects" alt="Typing SVG" />
   </a>
 </p>
 
@@ -159,5 +159,5 @@ Health-risk model on imbalanced clinical data.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>
