@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://bhavyavadher.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://bhavyavadher.github.io/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Toronto%2C%20Canada-111827?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Toronto" />
   <img src="https://komarev.com/ghpvc/?username=BhavyaVadher&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
@@ -154,7 +154,7 @@ Health-risk model on imbalanced clinical data.
 ## 📫 Let's connect
 
 <p align="center">
-  <a href="https://bhavyavadher.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://bhavyavadher.github.io/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/bhavyavadher/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
