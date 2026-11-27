@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Bhavya Vadher — Senior Developer · Data & Analytics · AI/ML" />
+  <img src="./assets/banner.svg" width="100%" alt="Bhavya Vadher — Senior Specialty Developer · Legacy Modernization · Automation" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Migrating+enterprise+R+%E2%86%92+Python+%40+CIBC;Building+pipelines+on+Databricks+%2B+Azure+Data+Factory;Turning+messy+data+into+executive+dashboards;Shipping+NLP+%26+computer+vision+projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Modernizing+security+automation+%40+CIBC;R+%2B+VBScript+%E2%86%92+Python%2C+Power+Automate%2C+TypeScript;Zero+logic+drift.+Byte-identical+output.;Ex-BMO%3A+data+models%2C+ADF+pipelines%2C+Power+BI" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,21 +19,21 @@
 
 ## 👋 About me
 
-I'm a data professional in Toronto who works where **analytics meets engineering**. Right now I'm at **CIBC**, leading the move of enterprise reporting jobs from **R to production Python**. Before that I built star-schema models, ADF pipelines and Power BI dashboards for executives at **BMO**.
+I take legacy code a business can't afford to break and rebuild it as **modern, tested automation** — with zero change to what it does. At **CIBC** I modernize security automation for Identity & Access Review operations, moving **R and VBScript to Python, Power Automate, Office Scripts and TypeScript**. Before that I spent 3+ years in data, including star-schema models, Azure Data Factory pipelines and 10+ Power BI dashboards at **BMO**.
 
 ```python
 class Bhavya:
-    role        = "Senior Developer @ CIBC"
+    role        = "Senior Specialty Developer @ CIBC"
     previously  = ["Data Analyst @ BMO", "Data Analyst @ ICE Robotics", "Jr. Data Analyst @ BISAG-N"]
-    education   = ["PG Cert, AI & ML — Lambton College (Dean's Honour List)",
-                   "B.E. Electronics & Communication — BVM"]
-    daily_stack = ["Python", "R", "SQL", "Databricks", "Azure Data Factory", "Power BI"]
-    focus_2026  = ["Modern data stack", "LLM-powered analytics", "Reusable automation frameworks"]
-    fun_fact    = "I'd rather write a pipeline than do the same report twice."
+    education   = ["Graduate Cert, AI & ML — Lambton College (Dean's Honour List)",
+                   "B.Tech, Electronics & Communication — BVM"]
+    daily_stack = ["Python", "R", "TypeScript", "Power Automate", "Office Scripts", "SQL"]
+    shipped     = ["10+ legacy workflows modernized", "3,200-line R → TypeScript port", "437-function Python library"]
+    motto       = "Same output, byte for byte — or it doesn't ship."
 ```
 
-- 🔭 **Now:** refactoring legacy R into tested, modular Python apps on Databricks
-- 🌱 **Learning:** LLM agents for analytics, dbt, lakehouse patterns
+- 🔭 **Now:** migrating legacy security automation to Python & Power Automate under enterprise DLP rules
+- 🧪 **How:** parity test suites (up to 43 tests per module), 10-phase flow architecture, clean handover docs
 - 🤝 **Open to:** data engineering, analytics engineering and applied AI collaborations
 - 🏆 **Recognition:** Performance Excellence Award (BMO) · Employee of the Year 2022 (BISAG-N)
 
@@ -49,6 +49,14 @@ class Bhavya:
 <p align="center"><b>Cloud, DevOps & Tooling</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,terraform,git,github,githubactions,linux&perline=8" alt="Cloud and DevOps" />
+</p>
+
+<p align="center"><b>Automation</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Office%20Scripts-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/VBScript-5C2D91?style=flat-square&logo=windows&logoColor=white" />
 </p>
 
 <p align="center"><b>Data & BI</b></p>
@@ -70,10 +78,10 @@ class Bhavya:
 
 | When | Where | What I did |
 |---|---|---|
-| **Jun 2026 → now** | 🏦 **CIBC** · Senior Developer | Lead R → Python migration of enterprise reporting & scheduled jobs; reusable Python modules, Databricks + ETL pipelines, code reviews |
-| **Apr 2025 → Jun 2026** | 🏦 **BMO Financial Group** · Data Analyst | Star/snowflake data models, Power BI + DAX executive dashboards, ADF ELT pipelines, data-quality frameworks · *Performance Excellence Award* |
+| **Jul 2026 → now** | 🏦 **CIBC** · Senior Specialty Developer | Modernized 10+ legacy security-automation workflows (R/VBScript → Python, Power Automate) with zero logic deviation; DLP-safe Power Automate pattern; 3,200-line R → TypeScript port and a 437-function Python library with byte-identical parity tests |
+| **Apr 2025 → Jul 2026** | 🏦 **BMO Financial Group** · Data Analyst | Star/snowflake data models, 10+ Power BI + DAX dashboards, ADF ETL/ELT pipelines across 5+ sources, data-quality frameworks · *Performance Excellence Award* |
 | **Sep 2024 → Apr 2025** | 🤖 **ICE Robotics** · Data Analyst | Power BI/Tableau dashboards for workforce KPIs, SQL + API integrations, predictive workforce planning |
-| **Jan 2022 → Mar 2023** | 🛰️ **BISAG-N** · Jr. Data Analyst | Python/SQL ETL for government-scale datasets, BI dashboards · *Employee of the Year 2022* |
+| **Jan 2022 → Mar 2023** | 🛰️ **BISAG-N** · Jr. Data Analyst | Python/SQL ETL for government-scale datasets, 15+ dashboards · *Employee of the Year 2022* |
 
 ---
 
