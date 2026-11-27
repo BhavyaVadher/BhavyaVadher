@@ -155,8 +155,7 @@ Health-risk model on imbalanced clinical data.
 
 <p align="center">
   <a href="https://bhavyavadher.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <!-- Add your LinkedIn URL below, then uncomment -->
-  <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
+  <a href="https://www.linkedin.com/in/bhavyavadher/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center">
