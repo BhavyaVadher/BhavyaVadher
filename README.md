@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Bhavya%20Vadher&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20R%2FPython%20Developer%20%E2%80%A2%20AI%2FML%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Bhavya Vadher" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Bhavya%20Vadher&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Senior%20Developer%20%E2%80%A2%20Data%20%26%20Analytics%20%E2%80%A2%20AI%2FML&descAlignY=58&descSize=18&animation=fadeIn" alt="Bhavya Vadher" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@ I'm a data professional in Toronto who works where **analytics meets engineering
 
 ```python
 class Bhavya:
-    role        = "R/Python Developer @ CIBC"
+    role        = "Senior Developer @ CIBC"
     previously  = ["Data Analyst @ BMO", "Data Analyst @ ICE Robotics", "Jr. Data Analyst @ BISAG-N"]
     education   = ["PG Cert, AI & ML — Lambton College (Dean's Honour List)",
                    "B.E. Electronics & Communication — BVM"]
@@ -70,7 +70,7 @@ class Bhavya:
 
 | When | Where | What I did |
 |---|---|---|
-| **Jun 2026 → now** | 🏦 **CIBC** · R/Python Developer | Lead R → Python migration of enterprise reporting & scheduled jobs; reusable Python modules, Databricks + ETL pipelines, code reviews |
+| **Jun 2026 → now** | 🏦 **CIBC** · Senior Developer | Lead R → Python migration of enterprise reporting & scheduled jobs; reusable Python modules, Databricks + ETL pipelines, code reviews |
 | **Apr 2025 → Jun 2026** | 🏦 **BMO Financial Group** · Data Analyst | Star/snowflake data models, Power BI + DAX executive dashboards, ADF ELT pipelines, data-quality frameworks · *Performance Excellence Award* |
 | **Sep 2024 → Apr 2025** | 🤖 **ICE Robotics** · Data Analyst | Power BI/Tableau dashboards for workforce KPIs, SQL + API integrations, predictive workforce planning |
 | **Jan 2022 → Mar 2023** | 🛰️ **BISAG-N** · Jr. Data Analyst | Python/SQL ETL for government-scale datasets, BI dashboards · *Employee of the Year 2022* |
